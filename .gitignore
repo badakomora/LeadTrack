@@ -1,0 +1,14 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+backend/db.sqlite3
+backend/db.sqlite3-wal
+backend/db.sqlite3-shm
+backend/staticfiles/
+backups/
+
+# secrets and local settings
+.env*
+!backend/.env.example
